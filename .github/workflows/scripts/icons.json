@@ -1,0 +1,43 @@
+{
+  "categories": [
+    {
+      "name": "CLOUD & INFRA",
+      "items": [
+        { "label": "AWS", "color": "#FF9900", "icon": "amazonaws" },
+        { "label": "EC2", "color": "#F59E0B", "icon": "amazonec2" }
+      ]
+    },
+    {
+      "name": "CONTAINERS",
+      "items": [
+        { "label": "Docker", "color": "#2496ED", "icon": "docker" }
+      ]
+    },
+    {
+      "name": "CI/CD & BUILD",
+      "items": [
+        { "label": "Jenkins", "color": "#D24939", "icon": "jenkins" },
+        { "label": "Maven", "color": "#C71A36", "icon": "apachemaven" },
+        { "label": "Git", "color": "#F05032", "icon": "git" },
+        { "label": "GitHub", "color": "#E2E8F0", "icon": "github" }
+      ]
+    },
+    {
+      "name": "OPERATING SYSTEMS",
+      "items": [
+        { "label": "Linux", "color": "#FCC624", "icon": "linux" },
+        { "label": "Ubuntu", "color": "#E95420", "icon": "ubuntu" },
+        { "label": "Windows", "color": "#0078D6", "icon": "windows" }
+      ]
+    },
+    {
+      "name": "LANGUAGES & DB",
+      "items": [
+        { "label": "Java", "color": "#ED8B00", "icon": "openjdk" },
+        { "label": "Python", "color": "#3776AB", "icon": "python" },
+        { "label": "MySQL", "color": "#4479A1", "icon": "mysql" },
+        { "label": "SQL", "color": "#38BDF8", "icon": "databricks" }
+      ]
+    }
+  ]
+}
