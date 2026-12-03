@@ -13,7 +13,7 @@
 
 </div>
 
-Computer Engineering graduate from Wardha, Maharashtra, India, and an aspiring DevOps and Cloud Engineer passionate about automation and reliable infrastructure. I work across AWS, Linux, Ubuntu, Git, GitHub, Jenkins, Maven, Docker, Java, Python, and MySQL to build and automate CI/CD workflows.
+Computer Engineering graduate from Wardha, Maharashtra, India, and an aspiring DevOps and Cloud Engineer passionate about cloud infrastructure and workflow automation. I work across AWS, EC2, Linux, Ubuntu, Git, GitHub, Jenkins, Maven, Docker, Java, Python, and MySQL to build reliable CI/CD pipelines.
 
 <div align="center">
 
